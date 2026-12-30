@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# Knowledge base artifacts & raw PDF
+data/
+lancedb_store/
+*.pdf
+
+# macOS & editors
+.DS_Store
+.vscode/
+.idea/
